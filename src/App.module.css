@@ -1,0 +1,12 @@
+.page { min-height: 100vh; padding: 0 var(--spacing-4) var(--spacing-12); }
+.hero { max-width: 720px; margin: 0 auto; padding: var(--spacing-12) 0 var(--spacing-6); text-align: center; }
+.kicker { color: var(--accent); font-weight: 600; font-size: 0.875rem; margin: 0 0 var(--spacing-3); }
+.title { font-family: var(--font-family-display); font-weight: 700; font-size: clamp(2.25rem, 7vw, 3.5rem); line-height: 1.05; margin: 0 0 var(--spacing-4); }
+.lede { font-size: 1.0625rem; color: var(--muted-foreground); margin: 0 auto var(--spacing-6); max-width: 34rem; }
+.stepNav { list-style: none; display: flex; justify-content: center; gap: var(--spacing-2); flex-wrap: wrap; margin: 0; padding: 0; }
+.stepNav button { display: inline-flex; align-items: center; gap: var(--spacing-2); min-height: 44px; padding: 0 var(--spacing-4); border: 1px solid var(--border); border-radius: var(--radius-full); background: var(--card); color: var(--foreground); font-weight: 500; cursor: pointer; }
+.stepNav button span { width: 24px; height: 24px; border-radius: var(--radius-full); display: grid; place-items: center; background: var(--foreground); color: var(--background); font-size: 0.8125rem; font-weight: 600; }
+.stepNav .navDone span { background: var(--success); color: var(--success-foreground); }
+.stepNav button:focus-visible { outline: none; box-shadow: var(--shadow-focus); }
+.footer { max-width: 960px; margin: var(--spacing-12) auto 0; text-align: center; font-size: 0.8125rem; color: var(--muted-foreground); }
+.footer a { color: inherit; }

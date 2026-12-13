@@ -1,0 +1,82 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-2);
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--animation-duration-fast), opacity var(--animation-duration-fast);
+  min-height: 44px;
+  padding: 0 var(--spacing-4);
+}
+.button:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.lg {
+  min-height: 52px;
+  padding: 0 var(--spacing-6);
+  font-size: 1rem;
+}
+.primary {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+.primary:hover:not(:disabled) {
+  opacity: 0.92;
+}
+.outline {
+  background: var(--card);
+  color: var(--foreground);
+  border-color: var(--border);
+}
+.outline:hover:not(:disabled) {
+  background: var(--muted);
+}
+.ghost {
+  background: transparent;
+  color: var(--foreground);
+}
+.ghost:hover:not(:disabled) {
+  background: var(--muted);
+}
+
+.input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 var(--spacing-4);
+  font-size: 16px;
+  color: var(--foreground);
+  background: var(--input);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+}
+.input::placeholder {
+  color: var(--muted-foreground);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--shadow-focus);
+}
+
+.skeleton {
+  border-radius: var(--radius);
+  background: linear-gradient(90deg, var(--muted) 0%, var(--card) 50%, var(--muted) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}

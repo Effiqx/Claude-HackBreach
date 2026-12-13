@@ -1,0 +1,26 @@
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  font-family: var(--font-family-display);
+  font-size: 1.5rem;
+  line-height: 1.15;
+  margin: 0 0 var(--spacing-2);
+}
+.num {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  display: grid;
+  place-items: center;
+  background: var(--foreground);
+  color: var(--background);
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 1rem;
+}
+.done {
+  background: var(--success);
+  color: var(--success-foreground);
+}
